@@ -3,4 +3,5 @@
 
 
 ### References
-1 https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
+* https://www.bogotobogo.com/Java/tutorials/Maven/Apache-Maven-Lifecycle.php
+* https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
