@@ -1,8 +1,9 @@
 
 ### Maven Local Repo
-   *  Local Repository
-   *  Central Repository
+   *  Local Repository (.m2 folder)
    *  Remote Repository
+      * ­default is central(https://repo.maven.apache.org/maven2/)
+      * override default (or) add addl repo’s (third­party/company­internal)
 
 Maven searches for the dependencies in the following order:
 
