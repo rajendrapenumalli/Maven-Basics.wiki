@@ -44,3 +44,10 @@ Tests	                ${basedir}/src/test
 Complied byte code	${basedir}/target
 distributable JAR	${basedir}/target/classes
 ```
+#### Mavenised Projects with
+* log4j
+* testng
+* junit
+* selenium
+* restAssured
+
