@@ -10,6 +10,10 @@
 ### Eclipse-Maven
    * Installing maven plugin from market store in eclipse
    * Creating Maven project in eclipse
+
+### Maven From CLI
+   * Creating Maven project in cmd
+
 ### POM file: Project Object Model
   * POM file structure
   * Super POM
@@ -18,6 +22,7 @@
   * Maven archetypes
   * Maven plugins
   * Maven dependencies
+  * Settings.xml file
   * Maven tasks and dependencies
 * Maven uses a standard directory layout and a default build lifecycle.
 Maven helps to manage the following −
