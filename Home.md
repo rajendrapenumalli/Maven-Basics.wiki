@@ -14,6 +14,7 @@
    * Creating Maven project in eclipse
 ### Maven From CLI
    * Creating Maven project in cmd
+   * Then importing into eclipse
 ### POM file: Project Object Model
   * POM file structure
   * Super POM
