@@ -29,7 +29,7 @@
   * Module/Child POM
   * Maven Co-ordinates (group-artifact-version)
   * Maven archetypes
-  * Maven plugins
+  * [Maven Plugins](https://maven.apache.org/plugins/index.html)
   * Maven dependencies
   * Settings.xml file
   * Maven tasks and dependencies
@@ -43,9 +43,10 @@ Maven helps to manage the following −
   *    Releases
   *    Distribution
   *    Mailing list
+
+#### Maven uses Convention over Configuration
+* Assuming, ${basedir} denotes the project location −
 ```
-Maven uses Convention over Configuration
-Assuming, ${basedir} denotes the project location −
 Item	               Default
 source code	        ${basedir}/src/main/java
 Resources	        ${basedir}/src/main/resources
