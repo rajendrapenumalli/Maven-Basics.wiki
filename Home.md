@@ -39,6 +39,7 @@ distributable JAR	${basedir}/target/classes
 ```
 
 ### Maven Phases
+* Following lifecycle phases (plus the other lifecycle phases not shown here) are executed sequentially to complete the default lifecycle
   *  **validate** - validate the project is correct and all necessary information is available
   *  **compile** - compile the source code of the project
   * **test** - test the compiled source code using a suitable unit testing framework. These tests should not require the code be packaged or deployed
