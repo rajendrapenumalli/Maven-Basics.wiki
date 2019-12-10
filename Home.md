@@ -1,7 +1,24 @@
 * Apache Maven is a software project management and comprehension tool.
-* POM: Project Object Model
+* Convention over configuration
 * Can be used to build and manage any Java-based project.
 * Maven is a complete build life cycle framework.
+* Maven Repositories
+  * Public Repositories
+  * Private Enterprise Level Repositories
+  * Local Repositories/Cache (in <user_home>/.m2/repositories/)
+* Installing maven
+### Eclipse-Maven
+   * Installing maven plugin from market store in eclipse
+   * Creating Maven project in eclipse
+### POM file: Project Object Model
+  * POM file structure
+  * Super POM
+  * Module/Child POM
+  * Maven Co-ordinates (group-artifact-version)
+  * Maven archetypes
+  * Maven plugins
+  * Maven dependencies
+  * Maven tasks and dependencies
 * Maven uses a standard directory layout and a default build lifecycle.
 Maven helps to manage the following −
   *    Builds
